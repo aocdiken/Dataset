@@ -1,0 +1,41 @@
+zaman,ogrenci_no,bolum,sehir,yas,uyku_saat,calisma_saat,ulasim_dk,memnuniyet,ulasim_aykiri,saat,gun
+2026-10-14 19:45:00,2024100,Psikoloji,Konya,24.0,6.0,15.0,45.0,4.0,False,19.0,Çarşamba
+2026-10-10 14:49:00,2024101,İnşaat Mühendisliği,Ankara,24.0,7.0,7.0,43.0,5.0,False,14.0,Cumartesi
+2026-10-09 10:45:00,2024102,Kimya,Konya,22.0,7.5,13.0,13.0,3.0,False,10.0,Cuma
+2026-10-07 15:02:00,2024103,Bilgisayar Mühendisliği,Ankara,,8.0,11.0,20.0,3.0,False,15.0,Çarşamba
+2026-10-06 09:28:00,2024104,İşletme,Ankara,20.0,7.5,22.0,20.0,5.0,False,9.0,Salı
+2026-10-07 10:49:00,2024105,Psikoloji,İstanbul,20.0,7.0,7.0,15.0,5.0,False,10.0,Çarşamba
+2026-10-05 11:40:00,2024106,İnşaat Mühendisliği,Ankara,23.0,7.5,8.0,30.0,5.0,False,11.0,Pazartesi
+2026-10-10 12:46:00,2024107,Kimya,Konya,19.0,7.5,12.0,31.0,3.0,False,12.0,Cumartesi
+2026-10-07 20:33:00,2024108,Bilgisayar Mühendisliği,Ankara,22.0,6.5,10.0,59.0,4.0,False,20.0,Çarşamba
+2026-10-01 13:26:00,2024109,İşletme,İzmir,24.0,7.0,14.0,40.0,4.0,False,13.0,Perşembe
+2026-10-04 21:17:00,2024110,Psikoloji,İstanbul,20.0,7.0,5.0,12.0,5.0,False,21.0,Pazar
+2026-10-12 12:10:00,2024111,İnşaat Mühendisliği,İzmir,,6.5,12.0,38.0,3.0,False,12.0,Pazartesi
+2026-10-08 22:09:00,2024112,Kimya,İzmir,19.0,6.5,6.0,35.0,5.0,False,22.0,Perşembe
+2026-10-06 22:05:00,2024113,Bilgisayar Mühendisliği,İzmir,23.0,6.5,11.0,20.0,4.0,False,22.0,Salı
+2026-10-14 11:46:00,2024114,İşletme,İzmir,19.0,6.0,13.0,14.0,5.0,False,11.0,Çarşamba
+2026-10-07 18:12:00,2024115,Psikoloji,İzmir,24.0,6.0,10.0,13.0,2.0,False,18.0,Çarşamba
+2026-10-11 17:25:00,2024116,İnşaat Mühendisliği,Ankara,21.0,,9.0,9.0,3.0,False,17.0,Pazar
+2026-10-01 10:29:00,2024117,Kimya,İstanbul,23.0,8.5,10.0,13.0,5.0,False,10.0,Perşembe
+2026-10-13 22:34:00,2024118,Bilgisayar Mühendisliği,Konya,21.0,7.5,,11.0,3.0,False,22.0,Salı
+2026-10-11 08:04:00,2024119,İşletme,İstanbul,21.0,7.5,10.0,9.0,3.0,False,8.0,Pazar
+2026-10-04 22:19:00,2024120,Psikoloji,İzmir,,9.5,14.0,13.0,5.0,False,22.0,Pazar
+2026-10-02 12:33:00,2024121,İnşaat Mühendisliği,Ankara,22.0,6.5,11.0,48.0,4.0,False,12.0,Cuma
+2026-10-02 17:54:00,2024122,Kimya,İzmir,19.0,,11.0,67.0,3.0,False,17.0,Cuma
+2026-10-12 22:19:00,2024123,Bilgisayar Mühendisliği,İstanbul,20.0,6.0,8.0,180.0,3.0,True,22.0,Pazartesi
+2026-10-03 15:02:00,2024124,İşletme,Konya,25.0,7.5,45.0,26.0,2.0,False,15.0,Cumartesi
+2026-10-13 09:31:00,2024125,Psikoloji,İzmir,22.0,5.5,12.0,61.0,,False,9.0,Salı
+2026-10-11 13:15:00,2024126,İnşaat Mühendisliği,İzmir,21.0,7.0,,49.0,4.0,False,13.0,Pazar
+2026-10-03 13:35:00,2024127,Kimya,Konya,25.0,5.5,20.0,65.0,,False,13.0,Cumartesi
+2026-10-08 14:08:00,2024128,Bilgisayar Mühendisliği,Ankara,25.0,8.5,7.0,,3.0,False,14.0,Perşembe
+2026-10-08 21:41:00,2024129,İşletme,İstanbul,19.0,8.5,12.0,38.0,,False,21.0,Perşembe
+2026-10-02 14:07:00,2024130,Psikoloji,İstanbul,23.0,,10.0,44.0,5.0,False,14.0,Cuma
+,2024131,İnşaat Mühendisliği,Ankara,25.0,6.5,10.0,46.0,3.0,False,,
+2026-10-02 19:25:00,2024132,Kimya,İstanbul,25.0,7.0,13.0,29.0,4.0,False,19.0,Cuma
+2026-10-11 20:01:00,2024133,Bilgisayar Mühendisliği,Konya,25.0,9.0,7.0,22.0,4.0,False,20.0,Pazar
+2026-10-09 21:52:00,2024134,İşletme,Ankara,19.0,6.5,8.0,5.0,5.0,False,21.0,Cuma
+2026-10-07 15:14:00,2024135,Psikoloji,İstanbul,23.0,6.5,7.0,25.0,3.0,False,15.0,Çarşamba
+2026-10-09 13:08:00,2024136,İnşaat Mühendisliği,İzmir,20.0,6.0,21.0,75.0,3.0,False,13.0,Cuma
+2026-10-04 16:09:00,2024137,Kimya,Konya,24.0,6.0,10.0,41.0,2.0,False,16.0,Pazar
+2026-10-09 15:40:00,2024138,Bilgisayar Mühendisliği,İzmir,19.0,7.0,10.0,30.0,3.0,False,15.0,Cuma
+2026-10-01 15:10:00,2024139,İşletme,İstanbul,21.0,7.5,12.0,26.0,4.0,False,15.0,Perşembe
